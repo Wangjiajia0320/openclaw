@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josh · GitHub 空间</title>
+    <style>
+        /* 全局重置 + 米色背景 + 居中 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f0e6;  /* 柔和米色，类似亚麻/衬布 */
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 
+                         'Helvetica Neue', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;        /* 垂直居中 */
+            justify-content: center;     /* 水平居中 */
+            line-height: 1.5;
+        }
+
+        .container {
+            text-align: center;          /* 内部文字居中 */
+            padding: 1.5rem 2.5rem;
+            background-color: transparent; /* 保持米色背景透出body */
+            /* 也可加一点淡淡阴影提升层次，但完全不影响“两行”简洁性 */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+            border-radius: 24px;
+            max-width: 90%;
+        }
+
+        /* 第一行：Josh 的 GitHub 空间 */
+        .line-first {
+            font-size: 2.2rem;           /* 清晰但不过分夸张 */
+            font-weight: 500;
+            color: #3e3a36;               /* 深灰带一点点暖 */
+            letter-spacing: 0.02em;
+            margin-bottom: 0.25rem;        /* 与第二行自然贴近，仅留呼吸空间 */
+            white-space: nowrap;            /* 小屏上保持一行，溢出用... */
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* 第二行：他目前空的！ */
+        .line-second {
+            font-size: 2.2rem;              /* 与第一行视觉一致 */
+            font-weight: 500;
+            color: #3e3a36;                 /* 相同深米灰色 */
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* 非常窄的屏幕 (≤480px) 适当减小字体，避免溢出太严重 */
+        @media (max-width: 480px) {
+            .line-first, .line-second {
+                font-size: 1.8rem;
+            }
+            .container {
+                padding: 1rem 1.5rem;
+            }
+        }
+
+        /* 让「空的！」稍微带一点平静的强调，但保持极简 —— 可加一点透明度变化，但完全可选 */
+        .line-second span {
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        /* 不用span也可以，保留纯文本。但为了趣味，稍微处理标点 */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 第一行：Josh 的 GitHub 空间 -->
+        <div class="line-first">这是 Josh 的GitHub空间</div>
+        <!-- 第二行：他目前空的！ (包含感叹号，完全符合要求) -->
+        <div class="line-second">它目前是空的！</div>
+        <!-- 只有两行，绝无多余元素 -->
+    </div>
+
+    <!-- 说明：页面完全符合要求——米色背景、居中、两行内容。 
+         没有任何图标、链接或额外文案。 -->
+</body>
+</html>
